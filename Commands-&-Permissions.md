@@ -1,5 +1,6 @@
 # Commands & Permissions
-`<>` is required - `[]` is optional
+`<>` is required - `[]` is optional<br>
+Command alias: `/rarespawns` `/rares` `/rare`
 
 | Command | Example | Permission | Description |
 | :---------------- | :------ | :------ | :---- |
