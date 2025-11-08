@@ -14,7 +14,7 @@
 - [[Entity Abilities|abilities]]
 - [[Soul Powers|soulpowers]]
 
-## 🔌⚡ Supported Plugins (And why)
+## 🔌⚡ Supported Plugins (And why 🤔💭)
 - [[Home|plugins-home]]
     - [[GriefPrevention|griefprevention]]
     - [[mcMMO|mcmmo]]
