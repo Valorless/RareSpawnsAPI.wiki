@@ -58,7 +58,7 @@ Troubleshooting
   - Reload the plugin or restart the server.
   - Confirm there aren't multiple lang.yml files (e.g., in a resource pack or config backup).
 - Color codes showing as literal "&a":
-  - This means that this message isn't being parsed correctly, and should be mentioned in [![alt](https://img.shields.io/github/issues/Valorless/RareSpawnsLite)](https://github.com/Valorless/RareSpawnsLite/issues) or on [![Discord](https://img.shields.io/discord/1212800809901760593)](https://discord.gg/yyEPqSeXF9)
+  - This means that this message isn't being parsed correctly, and should be mentioned in [![alt](https://img.shields.io/github/issues/Valorless/RareSpawnsLite)](https://github.com/Valorless/RareSpawnsLite/issues) or on Discord: [![Discord](https://img.shields.io/discord/1212800809901760593)](https://discord.gg/yyEPqSeXF9)
 .
 - Custom key ignored:
   - The plugin may expect specific keys; check source or docs to confirm supported keys.
