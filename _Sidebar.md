@@ -1,10 +1,10 @@
-# 📚 RareSpawns Wiki
+# 🐲 RareSpawns Wiki
 
-## 🚀 Getting Started
+## ✅ Getting Started
 - [[Home|Home]]
 - [[Commands & Permissions|Commands & Permissions]]
 
-## 🧠 Configuration
+## ⚙️ Configuration
 - [[Config|config.yml]]
 - [[Language|lang.yml]]
 
@@ -14,7 +14,7 @@
 - [[Entity Abilities|abilities]]
 - [[Soul Powers|soulpowers]]
 
-## 🔌 Supported Plugins (And why)
+## 🔌⚡ Supported Plugins (And why)
 - [[Home|plugins-home]]
     - [[GriefPrevention|griefprevention]]
     - [[mcMMO|mcmmo]]
@@ -28,7 +28,7 @@
     - [[Custom Entity Ability|ability-template.java]]
     - [[Custom Soul Power|soulpower-template.java]]
 
-## 👩‍💻 For Developers
+## </> For Developers
 - [[API Usage (For Developers)|api]]
 
 ---
