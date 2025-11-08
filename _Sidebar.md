@@ -18,7 +18,7 @@
 - [[Home|plugins-home]]
     - [[GriefPrevention|griefprevention]]
     - [[mcMMO|mcmmo]]
-    - [[Nexo|nexo]]
+    - [[Nexo/ItemsAdder/Oraxen|nexo-itemsadder-oraxen]]
     - [[PlaceholderAPI|placeholderapi]]
     - [[WorldGuard|worldguard]]
 
