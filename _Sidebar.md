@@ -2,12 +2,12 @@
 
 ## 🚀 Getting Started
 - [[Home|Home]]
-- [[Commands|commands.yml]]
-- [[Permissions|permissions.yml]]
+- [[Commands|Commands]]
+- [[Permissions|Permissions]]
 
 ## 🧠 Configuration
 - [[Config|config.yml]]
-- [[Language|config.yml]]
+- [[Language|lang.yml]]
 - [[Compiler Settings|advanced.yml]]
 
 ## 🍳 Resources
@@ -17,15 +17,15 @@
 - [[Soul Power Template|soulpower-template.java]]
 
 ## 🔌 Supported Plugins (And why)
-- [[Home|plugins-home.yml]]
-    - [[GriefPrevention|griefprevention.yml]]
-    - [[mcMMO|mcmmo.yml]]
-    - [[Nexo|nexo.yml]]
-    - [[PlaceholderAPI|placeholderapi.yml]]
-    - [[WorldGuard|worldguard.yml]]
+- [[Home|plugins-home]]
+    - [[GriefPrevention|griefprevention]]
+    - [[mcMMO|mcmmo]]
+    - [[Nexo|nexo]]
+    - [[PlaceholderAPI|placeholderapi]]
+    - [[WorldGuard|worldguard]]
 
 ## 👩‍💻 For Developers
-- [[API Usage (For Developers)|API]]
+- [[API Usage (For Developers)|api]]
 
 ---
 ### 🔎 Tips
