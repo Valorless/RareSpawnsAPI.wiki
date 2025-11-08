@@ -1,5 +1,8 @@
 # RareSpawns Configuration
 
+## Overview
+config.yml controls how "rare" mobs spawn, their grouping, spawn limits, fireworks, drop sharing and basic protections. Values are YAML keys at the top level. Comments in the config file give additional context — consult the file for examples of group definitions and shared-drops syntax.
+
 ```yaml
 ############################################################
 # +------------------------------------------------------+ #
