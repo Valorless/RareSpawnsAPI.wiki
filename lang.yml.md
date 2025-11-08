@@ -17,24 +17,11 @@ poweritem-no-exist: '&cSorry, this item no longer exists.'
 poweritem-no-permission: '&cYou do not have permission to use this item.'
 ```
 
-Message keys
-- prefix
-  - Example value: '&7[&6RareSpawns&7] '
-  - Type: string
-  - Description: Global chat prefix prepended to plugin messages. Includes color codes and trailing space if desired.
-  - Notes: Keep short; used in front of other messages for consistent formatting.
-
-- poweritem-no-exist
-  - Example value: '&cSorry, this item no longer exists.'
-  - Type: string
-  - Description: Message shown when a player attempts to use a "power item" that has been removed or no longer exists.
-  - Notes: Use placeholders or extra colors if you want to display the item name (plugin must support placeholders).
-
-- poweritem-no-permission
-  - Example value: '&cYou do not have permission to use this item.'
-  - Type: string
-  - Description: Message shown when a player lacks permission to use a power item.
-  - Notes: Prefix will usually appear before this message if the plugin prepends it automatically.
+| Key | Type | Default | Description |
+|---|---:|---|---|
+| prefix | string | '&7[&6RareSpawns&7] ' | Global chat prefix prepended to plugin messages. Includes color codes and trailing space if desired. |
+| poweritem-no-exist | string | '&cSorry, this item no longer exists.' | Message shown when a player attempts to use a power-item that no longer exists. |
+| poweritem-no-permission | string | '&cYou do not have permission to use this item.' | Message shown when a player lacks permission to use a power-item. |
 
 Color codes and placeholders
 - Color codes: Use & followed by the color/format code (e.g., &a, &b, &l). The plugin will typically translate & to the section sign (§) at runtime.
