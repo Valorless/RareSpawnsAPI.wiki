@@ -25,8 +25,8 @@
 ## 👑 Premium Features
 - [[Home|premium-home]]
     - [[Compiler Settings|advanced.yml]]
-    - [[Entity Ability Template|ability-template.java]]
-    - [[Soul Power Template|soulpower-template.java]]
+    - [[Custom Entity Ability|ability-template.java]]
+    - [[Custom Soul Power|soulpower-template.java]]
 
 ## 👩‍💻 For Developers
 - [[API Usage (For Developers)|api]]
