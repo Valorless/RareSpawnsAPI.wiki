@@ -27,7 +27,7 @@ compiler:
 | Key | Type | Default / Example | Description |
 |---|---:|---|---|
 | i-understand | boolean | false | Master safety switch. When false, advanced settings are ignored. Set to true only if you understand the advanced options. |
-| compiler.classpath | list(string) | - 'RareSpawns-1.0.0.202.jar' - 'RareSpawns/extension/CoolPlugin.jar' | JAR file paths (relative to the server's plugins directory) to add to the compiler classpath so custom ability code can reference their classes. Order matters. |
+| compiler.classpath | list(string) | `- 'RareSpawns-1.0.0.202.jar'`<br> `- 'RareSpawns/extension/CoolPlugin.jar'` | JAR file paths (relative to the server's plugins directory) to add to the compiler classpath so custom ability code can reference their classes. Order matters. |
 
 ## Practical tips:
 - Paths resolve relative to the server plugins directory (../plugins/). Use forward slashes for subfolders.
