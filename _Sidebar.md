@@ -25,7 +25,7 @@
     - [[WorldGuard|worldguard.yml]]
 
 ## 👩‍💻 For Developers
-- [[API Usage (For Developers)|api.yml]]
+- [[API Usage (For Developers)|API]]
 
 ---
 ### 🔎 Tips
