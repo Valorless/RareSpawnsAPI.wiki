@@ -2,8 +2,7 @@
 
 ## 🚀 Getting Started
 - [[Home|Home]]
-- [[Commands|Commands]]
-- [[Permissions|Permissions]]
+- [[Commands & Permissions|Commands & Permissions]]
 
 ## 🧠 Configuration
 - [[Config|config.yml]]
