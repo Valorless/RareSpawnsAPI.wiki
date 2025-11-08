@@ -1,5 +1,5 @@
 # RareSpawns Compiler Settings
-#### Only modify these if you understand the implications.
+#### ⚠️Only modify these if you understand the implications.
 ## Overview
 - Purpose: Advanced, low-level options for RareSpawns (features for power-user configuration and runtime extension).
 - Warning: The file itself warns that settings are "for advanced settings only" — do not edit unless you know what you're doing.
