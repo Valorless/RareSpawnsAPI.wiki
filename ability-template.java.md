@@ -104,6 +104,8 @@ abilities:
   3. Restart the server
 - Warning: adding arbitrary JARs can introduce compatibility or security issues. Only add trusted plugins and libraries.
 
+For more information, please refer to [[Compiler Settings|advanced.yml]].
+
 ## Security & best practices
 - Abilities are arbitrary Java code executed on your server — DO NOT run untrusted code.
 - Keep backups of your world and plugin data before testing new abilities; if they contain code that edits the world or plugin data.
