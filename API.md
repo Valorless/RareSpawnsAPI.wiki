@@ -5,6 +5,25 @@ Import `valorless.rarespawns.api.RareSpawnsAPI`.
 
 A minimal Java API for interacting with RareSpawns content. It exposes static helpers to detect rare entities and items, resolve IDs, construct items by ID (optionally randomized), and list available rare/entity/ability identifiers. It also provides access to the active JavaPlugin instance.
 
+<details>
+<summary><strong>Table of Contents</strong></summary>
+
+- [Getting started](#getting-started)
+  - [Maven](#maven)
+  - [Gradle](#gradle)
+- [API surface](#api-surface)
+- [Usage examples](#usage-examples)
+- [Notes and best practices](#notes-and-best-practices)
+- [EntityUtils](#entityutils)
+- [SpawnCause](#spawncause)
+- [Events](#events)
+  - [RareSpawnEvent](#rarespawnevent)
+  - [RareDeathEvent](#raredeathevent)
+  - [RareUpdateEvent](#rareupdateevent)
+- [Extra Information](#extra-information)
+
+</details>
+
 ## Getting started
 
 ### Maven
