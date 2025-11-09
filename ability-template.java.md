@@ -52,7 +52,7 @@ import org.bukkit.Location;
 import org.bukkit.Bukkit;
 
 /**
- * Example ability that pings nearby players when the rare executes the ability.
+ * Example ability that pings nearby players when the rare executes the ability, every 30 seconds.
  */
 @AbilityInfo(name = "Announce Presence", cooldown = "30", single = "false")
 public class MyAbility implements Ability {
