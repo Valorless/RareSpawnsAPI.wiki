@@ -2,18 +2,6 @@
 
 RareSpawns has optional integration with PlaceholderAPI so you can use dynamic placeholders (from other plugins) in chat, messages, scoreboards, GUIs and other plugins that support PlaceholderAPI.
 
-<details>
-<summary><strong>Table of Contents</strong></summary>
-
-- [Quick overview](#quick-overview)
-- [Installation & enablement](#installation--enablement)
-- [Usage](#usage)
-- [Discovering placeholders](#discovering-placeholders)
-- [Common scenarios](#common-scenarios)
-- [Troubleshooting](#troubleshooting)
-
-</details>
-
 **Important note**
 - RareSpawns does NOT provide its own placeholders at this time. It only supports parsing placeholders that come from external PlaceholderAPI expansions you install. If you need RareSpawns-specific placeholders, they are not available yet — you must rely on other plugins' expansions.
 
