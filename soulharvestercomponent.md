@@ -2,6 +2,28 @@
 
 This page documents the Soul Harvester feature (items that accumulate "souls" and unlock upgrades/powers).
 
+<details>
+<summary><strong>Table of Contents</strong></summary>
+
+- [Overview](#overview)
+- [Primary config snippet (reference)](#primary-config-snippet-reference)
+- [Config -> Runtime mapping](#config--runtime-mapping)
+- [Upgrade entries (structure and mapping)](#upgrade-entries-structure-and-mapping)
+  - [Common top-level upgrade keys](#common-top-level-upgrade-keys)
+  - [Type-specific subkeys (examples)](#type-specific-subkeys-examples)
+- [How souls are accumulated (runtime)](#how-souls-are-accumulated-runtime)
+- [Applying upgrades and powers](#applying-upgrades-and-powers)
+- [Soul Powers (runtime-compiled powers)](#soul-powers-runtime-compiled-powers)
+- [Persistence & namespacing](#persistence--namespacing)
+- [Permissions & protections](#permissions--protections)
+- [Example: small soul-harvester config](#example-small-soul-harvester-config)
+- [Testing checklist](#testing-checklist)
+- [Troubleshooting](#troubleshooting)
+- [Best practices & recommendations](#best-practices--recommendations)
+- [Developer references](#developer-references)
+
+</details>
+
 ## Overview
 - Soul Harvester items accumulate "souls" from player activity (kills, mining, fishing, defending, building) and unlock configurable upgrades when thresholds are reached.
 - Upgrades can change attributes, add enchantments, grant soul powers, change model data, set item names/lore, and more.
