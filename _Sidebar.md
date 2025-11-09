@@ -29,6 +29,7 @@
     - [[Custom Soul Power|soulpower-template.java]]
     - [[Power Item Component|poweritemcomponent]]
     - [[Soul Harvester Component|soulharvestercomponent]]
+    - [[Player Optout|optout]]
 
 ## </> For Developers
 - [[API Usage (For Developers)|api]]
