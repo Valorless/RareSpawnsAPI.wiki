@@ -2,6 +2,21 @@
 
 This page documents the "poweritem" configuration used in items (items/*.yml) and how those keys map to RareSpawns' PowerItemComponent.
 
+<details>
+<summary><strong>Table of Contents</strong></summary>
+
+- [What PowerItems are](#what-poweritems-are)
+- [Top-level keys and mapping to PowerItemComponent](#top-level-keys-and-mapping-to-poweritemcomponent)
+- [Behavioral notes & integrations](#behavioral-notes--integrations)
+- [Examples](#examples)
+- [Authoring tips & best practices](#authoring-tips--best-practices)
+- [Troubleshooting](#troubleshooting)
+- [Mapping quick table (config -> PowerItemComponent)](#mapping-quick-table-config---poweritemcomponent)
+- [Testing checklist](#testing-checklist)
+- [Additional developer notes](#additional-developer-notes)
+
+</details>
+
 ## What PowerItems are
 - PowerItems are special custom items that perform one of a small set of actions when used:
   - BREAKER — break allowed blocks instantly (optionally drop them)
