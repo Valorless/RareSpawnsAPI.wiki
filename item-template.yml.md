@@ -248,6 +248,7 @@ drops-multiplier:
 ## Food
 - Food attributes: `hunger`, `saturation`, `eat-speed`, `converts-to`, `can-always-eat`, `effects`, `sound`, `particles`, `animation`
 - Example (honey bottle style):
+### Pre-1.21.4
 ```yaml
 food:
  hunger: 6
@@ -257,12 +258,22 @@ food:
  can-always-eat: false
  effects:
   - SPEED:1:200:0.5
+ sound-done: ENTITY_ENDERMAN_SCREAM:1.2:0.6
+```
+### 1.21.4+
+```yaml
+food:
+ hunger: 6
+ saturation: 1.2
+ eat-speed: 1.61
+ can-always-eat: false
+ effects:
+  - SPEED:1:200:0.5
  sound: ENTITY_GENERIC_EAT
  sound-done: ENTITY_ENDERMAN_SCREAM:1.2:0.6
  particles: true
  animation: EAT
 ```
-
 ---
 
 ## Tool
@@ -326,7 +337,7 @@ equippable:
 
 ---
 
-## Egg (spawn egg items)
+## Egg (Regular eggs)
 - egg.hatch: boolean
 - egg.type: entity type to hatch
 - egg.amount: number of mobs spawned
@@ -342,7 +353,18 @@ egg:
 
 ---
 
-## PowerItem (custom mechanics feature)
+## Soulstone
+- Right-click item to summon entity defined by `entity`
+Example:
+```yaml
+soulstone:
+ entity: template
+ sound: ENTITY_EVOKER_CAST_SPELL:1.0:1.0
+```
+
+---
+
+## PowerItem (custom mechanics feature) - Premium
 - Power items have types: `BREAKER`, `REDSTONE`, `TROWEL`
 - Common keys: `type`, `consumable`, `blocks`, `worlds`, `drops`, `trowel-delay`, `trowel-cost`, `permission`, `sound`
 - Example:
@@ -359,18 +381,7 @@ poweritem:
 
 ---
 
-## Soulstone
-- Right-click item to summon entity defined by `entity`
-Example:
-```yaml
-soulstone:
- entity: template
- sound: ENTITY_EVOKER_CAST_SPELL:1.0:1.0
-```
-
----
-
-## Soul-harvester (custom progression mechanic)
+## Soul-harvester (custom progression mechanic) - Premium
 - Complex section for items that gain "souls" and unlock upgrades.
 - Keys include `gain-method`, `souls-per-gain`, `max-souls`, `upgrades` map with nested configuration for many upgrade types (attribute/enchantment/power/modeldata/itemmodel, etc.)
 - Example snippet:
