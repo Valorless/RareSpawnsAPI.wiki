@@ -27,6 +27,8 @@
     - [[Compiler Settings|advanced.yml]]
     - [[Custom Entity Ability|ability-template.java]]
     - [[Custom Soul Power|soulpower-template.java]]
+    - [[Power Item Component|poweritemcomponent]]
+    - [[Soul Harvester Component|soulharvestercomponent]]
 
 ## </> For Developers
 - [[API Usage (For Developers)|api]]
