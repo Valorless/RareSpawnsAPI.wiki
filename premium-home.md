@@ -19,4 +19,5 @@ Here's a little list of what is different and how:
 - [[Custom Soul Power|soulpower-template.java]] - Create your own or import new custom soul powers for the [[Soul Harvester Component|soulharvestercomponent]].
 - [[Compiler Settings|advanced.yml]] - Allows expansion of the 2 features above.
 - [[Power Item Component|poweritemcomponent]] - Create custom special items like bedrock-breakers, or a trowel used for texturing paths or walls.
+- [[Player Optout|optout]] - Let players opt-out of mobs from RareSpawns spawning near them.
 - And Much more to come.
