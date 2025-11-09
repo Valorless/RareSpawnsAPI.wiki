@@ -10,7 +10,7 @@ This page explains how to create, install and use custom abilities for rares in 
 - Reference the ability ID in the entity's abilities list (optionally add a per-use cooldown).
 
 ## Important constraints / requirements
-- Server must run with a JDK (not a JRE) because abilities are compiled at runtime using the Java compiler API. If the compiler is unavailable you will see errors in the console.
+- Server must run with a JDK "Java Development Kit" (not a JRE "Java Runtime Environment") because abilities are compiled at runtime using the Java compiler API. If the compiler is unavailable you will see errors in the console.
 - The runtime compiler will prepend imports for common Bukkit/RareSpawns classes, so your source file should NOT include a package declaration — places it in the default package.
 - Class name must exactly match the filename (case-sensitive).
 - The class must:
