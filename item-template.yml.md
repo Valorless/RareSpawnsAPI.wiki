@@ -364,7 +364,7 @@ soulstone:
 
 ---
 
-## PowerItem (custom mechanics feature) - Premium
+## PowerItem (custom mechanics feature) - Premium [[Power Item Component|poweritemcomponent]]
 - Power items have types: `BREAKER`, `REDSTONE`, `TROWEL`
 - Common keys: `type`, `consumable`, `blocks`, `worlds`, `drops`, `trowel-delay`, `trowel-cost`, `permission`, `sound`
 - Example:
@@ -381,7 +381,7 @@ poweritem:
 
 ---
 
-## Soul-harvester (custom progression mechanic) - Premium
+## Soul-harvester (custom progression mechanic) - Premium [[Soul Harvester Component|soulharvestercomponent]]
 - Complex section for items that gain "souls" and unlock upgrades.
 - Keys include `gain-method`, `souls-per-gain`, `max-souls`, `upgrades` map with nested configuration for many upgrade types (attribute/enchantment/power/modeldata/itemmodel, etc.)
 - Example snippet:
