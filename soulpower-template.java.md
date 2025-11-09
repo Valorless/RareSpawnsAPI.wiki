@@ -1,6 +1,6 @@
 # Custom Soul Powers
 
-Soul Powers are small, runtime‑compiled Java scripts that can be granted to players via Soul Harvester upgrades. They work similarly to the "Ability" system (which targets mobs), but Soul Powers execute in a player context and are intended to provide player-facing effects (buffs, temporary actions, triggers on player events like onKill/onAttack/onDefence).
+Soul Powers are small, runtime‑compiled Java scripts that can be granted to players via Soul Harvester upgrades. They work similarly to the [[Custom Entity Ability|ability-template.java]] system (which targets mobs), but Soul Powers execute in a player context and are intended to provide player-facing effects (buffs, temporary actions, triggers on player events like onKill/onAttack/onDefence).
 
 This page explains how to write Soul Powers, where to place them, how they're compiled/loaded, how they are triggered by the Soul Harvester system, and how to test them safely.
 
