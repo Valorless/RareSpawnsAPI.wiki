@@ -2,6 +2,25 @@
 
 This page explains how to create, install and use custom abilities for rares in RareSpawns. It is written for server operators and creators who will place Java source files in the plugin data folder — no build tools required if you follow the runtime-compiler approach included with RareSpawns.
 
+<details>
+<summary><strong>Table of Contents</strong></summary>
+
+- [Quick summary](#quick-summary)
+- [Important constraints / requirements](#important-constraints-requirements)
+- [Ability metadata: @AbilityInfo](#ability-metadata-abilityinfo)
+- [Where to put files](#where-to-put-files)
+- [How to name the class/file and formatting rules](#how-to-name-the-classfile-and-formatting-rules)
+- [Minimal example (copy-paste into plugins/RareSpawns/abilities/MyAbility.java)](#minimal-example-copy-paste-into-pluginsrarespawnsabilitiesmyabilityjava)
+- [How the file is compiled and loaded](#how-the-file-is-compiled-and-loaded)
+- [Referencing your ability from entity files](#referencing-your-ability-from-entity-files)
+- [Testing your ability](#testing-your-ability)
+- [Advanced usage & external dependencies](#advanced-usage-and-external-dependencies)
+- [Security & best practices](#security-and-best-practices)
+- [Examples of custom abilities](#examples-of-custom-abilities)
+- [Troubleshooting checklist](#troubleshooting-checklist)
+
+</details>
+
 ## Quick summary
 - Write a Java class that implements the RareSpawns Ability interface.
 - Put the .java file in the plugin data folder: plugins/RareSpawns/abilities/ (i.e. <server>/plugins/RareSpawns/abilities/).
