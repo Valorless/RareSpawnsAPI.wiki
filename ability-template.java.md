@@ -60,7 +60,7 @@ public class MyAbility implements Ability {
     public void execute(EntityData data, Mob rare) {
         // Simple example: send a message to nearby players
         for (Player p : valorless.rarespawns.api.EntityUtils.getPlayersInRadius(rare, 20.0)) {
-            p.sendMessage("A " + data.name + " stirs nearby!");
+            p.sendMessage("A " + data.customName + " stirs nearby!");
         }
 
         // You can use 'rare' to get location, world, target, etc.
