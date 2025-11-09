@@ -1,6 +1,29 @@
 # Nexo, ItemsAdder & Oraxen Integration
 _The page below will explain about Nexo specifically, you can do the same steps for ItemsAdder and Oraxen._
 
+<details>
+<summary><strong>Table of Contents</strong></summary>
+
+- [Nexo, ItemsAdder & Oraxen Integration](#nexo-itemsadder--oraxen-integration)
+  - [Overview](#overview)
+  - [Summary](#summary)
+    - [What RareSpawns can do with these integrations](#what-rarespawns-can-do-with-these-integrations)
+  - [Enable Integration](#enable-integration)
+    - [Install](#install)
+    - [Restart & confirm](#restart--confirm)
+  - [How you will use these in RareSpawns](#how-you-will-use-these-in-rarespawns)
+    - [Drops (entity drop-tables)](#drops-entity-drop-tables)
+    - [Shared or group drops](#shared-or-group-drops)
+    - [Power-items & "papers" (placing custom blocks)](#power-items--papers-placing-custom-blocks)
+  - [Practical examples — copy/paste snippets](#practical-examples--copy-paste-snippets)
+    - [Entity drop example](#entity-drop-example)
+    - [Shared-drops example](#shared-drops-example)
+  - [Testing and verification](#testing-and-verification)
+  - [Troubleshooting (simple checks)](#troubleshooting-simple-checks)
+  - [Notes & best practices](#notes--best-practices)
+
+</details>
+
 ## Overview
 This guide explains what each integration does in RareSpawns and shows the config-level steps and examples you can use as a server operator. You will not need to touch or build plugin code — just install the Nexo plugin and edit RareSpawns' config/entity/item files as described below.
 
