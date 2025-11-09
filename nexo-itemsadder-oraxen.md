@@ -4,15 +4,14 @@ _The page below will explain about Nexo specifically, you can do the same steps 
 <details>
 <summary><strong>Table of Contents</strong></summary>
 
-- [Nexo, ItemsAdder & Oraxen Integration](#nexo-itemsadder--oraxen-integration)
-  - [Overview](#overview)
-  - [Summary](#summary)
-  - [Enable Integration](#enable-integration)
-  - [How you will use these in RareSpawns](#how-you-will-use-these-in-rarespawns)
-  - [Practical examples — copy/paste snippets](#practical-examples--copy-paste-snippets)
-  - [Testing and verification](#testing-and-verification)
-  - [Troubleshooting (simple checks)](#troubleshooting-simple-checks)
-  - [Notes & best practices](#notes--best-practices)
+- [Overview](#overview)
+- [Summary](#summary)
+- [Enable Integration](#enable-integration)
+- [How you will use these in RareSpawns](#how-you-will-use-these-in-rarespawns)
+- [Practical examples — copy/paste snippets](#practical-examples--copy-paste-snippets)
+- [Testing and verification](#testing-and-verification)
+- [Troubleshooting (simple checks)](#troubleshooting-simple-checks)
+- [Notes & best practices](#notes--best-practices)
 
 </details>
 
