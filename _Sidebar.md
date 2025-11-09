@@ -15,12 +15,11 @@
 - [[Soul Powers|soulpowers]]
 
 ## 🔌⚡ Supported Plugins (And why 🤔💭)
-- [[Home|plugins-home]]
-    - [[GriefPrevention|griefprevention]]
-    - [[mcMMO|mcmmo]]
-    - [[Nexo/ItemsAdder/Oraxen|nexo-itemsadder-oraxen]]
-    - [[PlaceholderAPI|placeholderapi]]
-    - [[WorldGuard|worldguard]]
+- [[GriefPrevention|griefprevention]]
+- [[mcMMO|mcmmo]]
+- [[Nexo/ItemsAdder/Oraxen|nexo-itemsadder-oraxen]]
+- [[PlaceholderAPI|placeholderapi]]
+- [[WorldGuard|worldguard]]
 
 ## 👑 Premium Features
 - [[Home|premium-home]]
