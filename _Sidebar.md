@@ -20,6 +20,7 @@
 - [[Nexo/ItemsAdder/Oraxen|nexo-itemsadder-oraxen]]
 - [[PlaceholderAPI|placeholderapi]]
 - [[WorldGuard|worldguard]]
+- [[Towny|towny]]
 
 ## 👑 Premium Features
 - [[Home|premium-home]]
