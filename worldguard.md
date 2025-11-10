@@ -11,7 +11,7 @@ This short page explains how RareSpawns interacts with WorldGuard for PowerItems
 ## What RareSpawns checks
 - Before executing any PowerItem action, RareSpawns calls WorldGuard and checks if the player can build in the region, or has administrative bypass permissions.
   - If that check returns false, the PowerItem action is blocked and nothing happens.
-  - If WorldGuard is not installed, RareSpawns skips this check and PowerItems work normally.<br>But still runs [[GriefPrevention|griefprevention]] checks if present.
+  - If WorldGuard is not installed, RareSpawns skips this check and PowerItems work normally.<br>But still runs [[GriefPrevention|griefprevention]] & [[Towny|towny]] checks if present.
 
 ## Practical effects (for operators and players)
 - In WorldGuard-protected regions where the player does not have build permission, PowerItems will not be allowed to:
