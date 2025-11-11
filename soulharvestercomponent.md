@@ -28,6 +28,10 @@ This page documents the Soul Harvester feature (items that accumulate "souls" an
 - Upgrades can change attributes, add enchantments, grant soul powers, change model data, set item names/lore, and more.
 - Souls and applied upgrades are stored on the item via the plugin's PersistentDataContainer (PDC) so progression persists with the item.
 
+https://youtu.be/XBV-M6mL2rQ
+
+https://github.com/user-attachments/assets/9349be27-ed33-427b-b047-ef08d15d8361
+
 <details>
 <summary><strong>Example: 9-step Soul Harvester upgrade chain (one of each type) — click to expand</strong></summary>
 
