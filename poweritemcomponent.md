@@ -24,6 +24,12 @@ This page documents the "poweritem" configuration used in items (items/*.yml) an
   - TROWEL — place a random block from the user's hotbar onto the targeted face (great for landscaping/texturing)
 - PowerItems are configured per-item in items/*.yml under the `poweritem:` section. The plugin loads these into PowerItemComponent instances at runtime.
 
+https://youtu.be/1eWUQvz_gJI
+
+https://github.com/user-attachments/assets/50268c9b-864d-4dcd-b253-f1c1d894607e
+
+
+
 ## Top-level keys and mapping to PowerItemComponent
 - type (required)
   - YAML: type: 'BREAKER' (string)
