@@ -16,11 +16,12 @@
 
 ## 🔌⚡ Supported Plugins (And why 🤔💭)
 - [[GriefPrevention|griefprevention]]
+- [[HavenBags|havenbags]]
 - [[mcMMO|mcmmo]]
 - [[Nexo/ItemsAdder/Oraxen|nexo-itemsadder-oraxen]]
 - [[PlaceholderAPI|placeholderapi]]
-- [[WorldGuard|worldguard]]
 - [[Towny|towny]]
+- [[WorldGuard|worldguard]]
 
 ## 👑 Premium Features
 - [[Home|premium-home]]
