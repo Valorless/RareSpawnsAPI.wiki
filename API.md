@@ -38,8 +38,8 @@ A minimal Java API for interacting with RareSpawns content. It exposes static he
 
 <dependency>
     <groupId>com.github.Valorless</groupId>
-    <artifactId>RareSpawns</artifactId>
-    <version>VERSION</version>
+    <artifactId>RareSpawnsAPI</artifactId>
+    <version>BetaAPI</version>
 </dependency>
 ```
 ### Gradle
@@ -53,7 +53,7 @@ dependencyResolutionManagement {
 }
 
 dependencies {
-	implementation 'com.github.Valorless:RareSpawns:VERSION'
+	implementation 'com.github.Valorless:RareSpawnsAPI:BetaAPI'
 }
 ```
 
